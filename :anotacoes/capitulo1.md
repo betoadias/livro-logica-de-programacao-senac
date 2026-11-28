@@ -130,6 +130,25 @@ Veja como fica o refinamento da ação Colocar o câmbio em "ponto morto".
     Soltar a embreagem
   fim-ref
 ```
+## Formas de representação do algoritmo
+Até agora os algoritmos foram representados por palavras, porém existem outras maneiras de representá-los. Conheça três dessas representações.
+
+### Pseudocódigo
+Foi a maneira utilizada para representar o algoritmo até aqui, ou seja, por meio de comandos escritos na língua portuguesa. Essa representação é conhecida como pseudocódigo, português estruturado ou portugol. Sua característica principal é justamente a proximidade com 
+a linguagem humana.
+
+### Fluxograma
+Utiliza figuras para representar o fluxo dos dados e os comandos do algoritmo. Essa representação é ótima para descrever algoritmos de pequeno e médio tamanhos, como o do próximo exemplo. Abordaremos somente as figuras mais comuns, entretanto, existem uma vasta quantidade de figuras que podem ser utilizadas em um fluxograma.
+
+<img width="559" height="662" alt="fluxograma" src="https://github.com/user-attachments/assets/d9d1f63e-711f-458e-9374-b8b1cba11cd9" />
+
+### Diagrama de Chapin
+Também conhecido como diagrama de Shneiderman ou diagrama N-S. Modelo de representação que utiliza quadrados e retângulos para descrever as ações.
+
+<img width="498" height="413" alt="Captura de tela de 2026-11-28 13-43-48" src="https://github.com/user-attachments/assets/3cec5c7a-5aea-4ad3-b3a4-f452568286b9" />
+
+Os comandos início e fim não existem no diagrama de Chapin.
+
 
 
 

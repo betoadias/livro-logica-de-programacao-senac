@@ -34,4 +34,5 @@ Exemplo:
 ## Sumário de Estudo
 - **Setup:** estrutura inicial do repositório e padrão de commits
 - **Introdução:** hardware e software; familiarização com termos de programação *(concluído)*
-- **Capítulo 1:** lógica de programação e suas representações *(em andamento)*
+- **Capítulo 1:** lógica de programação e suas representações *(concluído)*
+- **Capítulo 2:** constantes e variáveis *(em andamento)*

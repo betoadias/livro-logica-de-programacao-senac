@@ -123,5 +123,27 @@ Baseado no algoritmo da atividade 2, refine as ações **Entrar no carro** e **C
        Soltar a embreagem devagar
      fim
    ```
-   **Obs.: Somente as ações inicio e fim estão em letras minúsculas, pois somente elas e a ação refinamento (ref.) foram apresentadas como comandos ou ações primitivas**. 
+   **Obs.: Somente as ações inicio e fim estão em letras minúsculas, pois somente elas e a ação refinamento (ref.) foram apresentadas como comandos ou ações primitivas**.
 
+   ---
+
+# Atividade 4 - Representando o algoritmo
+
+## Objetivo: Conhecer as formas de representação do algoritmo.
+
+## Tarefa: Representar um algoritmo em pseudocódigo, fluxograma e diagrama de Chapin.
+
+### Problema
+Represente o algotimo da atividade 3 em fluxograma e diagrama de Chapin, não precisa representar em pseudocódigo, pois ele já está nessa representação na atividade 3.
+
+### Solução
+
+1. Representação do algoritmo em fluxograma:
+
+   <img width="420" height="762" alt="Captura de tela de 2026-11-28 14-03-21" src="https://github.com/user-attachments/assets/ef69cda2-17ae-40d7-a1da-69db91f634b1" />
+
+2. Representação do algoritmo em diagrama de Chapin:
+
+   <img width="377" height="547" alt="Captura de tela de 2026-11-28 14-08-23" src="https://github.com/user-attachments/assets/2ca19302-d384-44a8-92a8-7bdaa899442c" />
+
+   

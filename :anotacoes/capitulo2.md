@@ -30,3 +30,60 @@ Esses conjuntos devem ser colocados entre aspas para não serem confundidos com 
 
    Exemplos: verdadeiro, falso.
 
+## Variáveis
+Todo computador possui uma memória. Essa memória é similar a uma grande mesa contendo várias caixas. Quando alguém quer guardar um documento, 
+vai até a mesa, lê as informações referentes aos conteúdos das caixas, abre uma delas e coloca o documento dentro.
+
+Imagine que você queira guardar o papel como nome de uma pessoa (Maria) dentro de uma das nove caixas que estão sobre uma mesa.
+A mesa e as caixas estão representadas na figura a seguir. Observe que, com exceção da caixa 9, nenhuma delas indica algum documento guardado.
+
+<img width="344" height="259" alt="Captura de tela de 2026-11-29 11-52-33" src="https://github.com/user-attachments/assets/fab38b4a-7fbe-4f19-97dd-f50eca5e433c" />
+
+Assim, você pode colocar o nome Maria em qualquer uma das caixas, exceto na caixa 9. Na figura, ele foi colocado na caixa 1, identificada coma palavra PESSOA. 
+Isso evita que o nome Maria seja confundido com outro nome, sobreposto (apagado) por outro dado e também serve para que seja localizado mais rapidamente.
+
+<img width="346" height="262" alt="Captura de tela de 2026-11-29 12-19-25" src="https://github.com/user-attachments/assets/78598848-180f-4249-a4bf-4ac507313cd0" />
+
+No computador é a mesma coisa, ou seja, a memória é composta de partes que podem guardar informações, referenciadas por endereços. 
+Cada parte da memória do computador possui o seu endereço, que são códigos de grande complexidade.
+
+No exemplo acima, o dado Maria ocupa a parte da memória que está no endereço (caixa) 1. Para facilitar o acesso ao endereço de memória, foi referenciado a ele 
+o nome PESSOA. Isso permite localizar imediatamente a caixa, sem precisar saber em que posição ela se encontra.
+
+A esse nome associado ao endereço da memória, denomina-se **variável**. Portanto, quando quiser armazenar algum dado, basta criar uma variável para guardá-lo.
+
+O nome de uma variável, chamado identificador, deve sempre indicar o que está sendo armazenado. No exemplo, o identificador PESSOA, mesmo antes de se acessar a variável 
+e ver o conteúdo, indica que o dado se refere a uma pessoa. O mesmo acontece em relação ao nome da variável que identifica o endereço 9. O nome IDADE identifica 
+automaticamente o dado armazenado.
+
+### Regras para a criação de um nome (identificador) para a variável. Essas regras diferenciam a variável da constante:
+
+   1. O nome da variável pode ser formado por um ou mais caracteres e deve estar sempre em letras maiúsculas;
+   2. O primeiro caractere deve ser, obrigatoriamente, uma letra e os demais caracteres podem ser letras ou números;
+   3. Não é permitido o uso de símbolos, sinais gráficos e de pontuação, exceto o sinal underline.
+
+   **Exemplos de identificadores permitidos:**
+
+      - A
+      - T2
+      - IDADE
+      - NOME
+      - END2
+      - NOME_DO_ALUNO
+
+   **Exemplos de identificadores não permitidos:**
+
+      - 6G
+      - 45
+      - F&T$
+      - END(2)
+      - A*F
+      - NOME-DO-ALUNO
+      
+O algoritmo é formado por variáveis. Cada variável pode conter apenas um valor. Quando mais de um valor é inserido, o valor antigo é substituído pelo valor recente.
+Voltando ao exemplo das caixas, é como se, em cada uma, coubesse apenas um papel.
+      
+
+
+
+

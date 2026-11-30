@@ -82,6 +82,36 @@ automaticamente o dado armazenado.
       
 O algoritmo é formado por variáveis. Cada variável pode conter apenas um valor. Quando mais de um valor é inserido, o valor antigo é substituído pelo valor recente.
 Voltando ao exemplo das caixas, é como se, em cada uma, coubesse apenas um papel.
+
+### Tipos de variáveis
+As variáveis se diferenciam pelo conteúdo. Como esse conteúdo é uma constante, a variável pode ser numérica, literal ou lógica.
+
+Porém, como diferenciar uma variável numérica de uma literal? Para solucionar esse problema, você deve declarar as variáveis.
+
+### Declarando variáveis
+No início do algoritmo, sempre indique as variáveis que serão utilizadas. Assim, o computador reserva um espaço na memória para cada uma.
+
+No exemplo do nome Maria, a variável declarada, em pseudocódigo, é:
+
+   ```
+      início
+         PESSOA:literal
+      fim
+   ```
+Foi escolhido o tipo literal porque o conteúdo da variável é composto por letras.
+
+Portanto, para declarar a variável, a estrutura do comando é a seguinte: **< identificador > : < tipo de variável >**.
+
+As representações do algoritmo por meio do fluxograma e diagrama de Chapin não possuem declaração de variáveis.
+
+Veja como fica a declaração da variável correspondente à caixa 9 do exemplo.
+
+   ```
+      início
+         IDADE:numérico
+      fim
+   ```
+
       
 
 

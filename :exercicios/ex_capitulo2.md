@@ -47,7 +47,9 @@ RG, nome do pai, nome da mãe e grau de escolaridade. Utilize pseudocódigo para
 2. Classifique os dados segundo os tipos das variáveis (numéricos, literais ou lógicos) que irão armazená-lo:
 
    **- Variáveis literais:** nome, sexo, endereço, cidade, estado, nome do pai, nome da mãe;
+   
    **- Variáveis numéricas:** telefone, CEP, RG, data de nascimento, grau de escolaridade;
+   
    **- Variáveis lógicas:** nenhum.
 
 O dado referente à data de nascimento foi colocado em uma variável numérica porque deverão ser digitados apenas os números,

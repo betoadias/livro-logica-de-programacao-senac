@@ -112,6 +112,26 @@ Veja como fica a declaração da variável correspondente à caixa 9 do exemplo.
       fim
    ```
 
+### Comentando algoritmos
+Um algoritmo deve ser construído de maneira que seja entendido e executado facilmente. Para que isso ocorra, são necessárias informações
+auxiliares denominadas comentários.
+
+Os comentários existem no pseudocódigo e no fluxograma, mas não são utilizadas no diagrama de Chapin.
+
+1. Comentários no pseudocódigo: devem ser colocados entre chaves {}.
+
+```
+   início
+      PESSOA: literal   {Variável para armazenar o nome}
+      IDADE: numérico   {Variável para armazenar a idade}
+   fim
+```
+
+2. Comentários no fluxograma: devem ser precedidos por uma reta pontilhada seguido de um colchete ..........[
+
+<img width="578" height="337" alt="Captura de tela de 2026-12-01 16-17-09" src="https://github.com/user-attachments/assets/6eccdd09-f094-4d9b-aab0-cffaec390a15" />
+
+
       
 
 

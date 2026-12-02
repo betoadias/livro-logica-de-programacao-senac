@@ -131,7 +131,51 @@ Os comentários existem no pseudocódigo e no fluxograma, mas não são utilizad
 
 <img width="578" height="337" alt="Captura de tela de 2026-12-01 16-17-09" src="https://github.com/user-attachments/assets/6eccdd09-f094-4d9b-aab0-cffaec390a15" />
 
+### Comando de  atribuição
+Atribui um valor à variável. A sintaxe desse comando é uma seta entre o identificador e o valor a ser armazenado. O comando atribuição é utilizad
+nas três representações:
 
+1. Pseudocódigo: 
+   
+   [identificador] <- [valor a ser armazenado]
+
+2. Fluxograma:
+
+   [identificador] <- [valor a ser armazenado]
+
+3. Diagrama de Chapin
+
+   [identificador] <- [valor a ser armazenado]
+
+Veja um exemplo do comando atribuição em pseudocódigo:
+
+```
+   início
+      PESSOA: literal
+      IDADE: numérico
+      PESSOA <- "Maria"
+      IDADE <- 26
+   fim
+```
+Quando o computador executar os comandos PESSOA:literal e IDADE:numérico, serão criados dois locais na memória,
+um para armazenar dados literais e outro para dados numéricos.
+
+| Identificador | Tipo de dado |
+| --- | --- | 
+| PESSOA | Literal |
+| IDADE | Numérico |
+
+Em seguida, serão armazenados os valores Maria na variável PESSOA e 26 na variável IDADE. Lembre-se que, 
+no algoritmo, Maria está entre aspas por se tratar de uma constante literal.
+
+| Identificador | Tipo de dado | Dado armazenado |
+| --- | --- | --- |
+| PESSOA | Literal | Maria
+| IDADE | Numérico | 26
+
+A variável e o seu respectivo valor devem ser sempre do mesmo tipo, portanto, nunca utilize o comando atribuição 
+para colocar um valor em uma variável que não seja compatível com o tipo da variável. Por exemplo, NOME <- 26.
+   
       
 
 

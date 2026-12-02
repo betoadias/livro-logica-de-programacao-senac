@@ -82,6 +82,82 @@ o telefone, em que não serão digitados o hífen e os parênteses que separam o
          FONE, CEP, RG, DATANASC, GRAUESC: numérico
       fim
    ```
+---
 
+# Atividade 3 - Armazenando valores em variáveis comentadas
 
+## Objetivos: 
+   - Aprender a comentar as variáveis;
+   - Utilizar o comando atribuição.
+
+## Tarefa: Armazenar valores nas variáveis, comentando suas funções.
+
+### Problema
+Retomando a atividade 2 desde capítulo, que inicia o algoritmo de cadastramento dos alunos, atribua os dados 
+de um aluno nas variáveis já declaradas. Os valores a serem atribuídos são: 
+
+   André Martins, masculino, Rua Santo Antônio, 29 - Centro, São Paulo, SP, 102456827, 234-4565, 07/12/81, 345443-34,
+   João Martins, Maria Martins, 2º Grau.
+
+Represente as declarações em pseudocódigo.
+
+### Solução
+
+1. Aproveite as variáveis declaradas na atividade 2;
+
+   ```
+      início
+         NOME, SEXO, ENDERECO, CIDADE, UF, PAI, MAE: literal
+         FONE, CEP, RG, DATANASC, GRAUESC: numérico
+      fim
+   ```
+
+2. Insira um comentário para a finalidade de cada variável;
+
+   ```
+      início
+         NOME,                     {Variável para armazenar o nome do aluno}
+         SEXO,                     {Variável para armazenar o sexo do aluno}
+         ENDERECO,                 {Variável para armazenar o endereço do aluno}
+         CIDADE,                   {Variável para armazenar o nome da cidade onde o aluno reside}
+         UF,                       {Variável para armazenar a sigla do estado onde o aluno reside}
+         PAI,                      {Variável para armazenar o nome do pai do aluno}
+         MAE: literal              {Variável para armazenar o nome da mãe do aluno}
+         FONE,                     {Variável para armazenar o telefone do aluno, considerando apenas os números}
+         CEP,                      {Variável para armazenar o CEP da residência do aluno, considerando apenas os números}
+         RG,                       {Variável para armazenar o Registro Geral do aluno, considerando apenas os números}
+         DATANASC,                 {Variável para armazenar a data de nascimento do aluno, considerando apenas os números}
+         GRAUESC: numérico         {Variável para armazenar o grau de escolaridade do aluno. Serão aceitos somente 0 (analfabeto, 1 (1º grau), 2 (2º grau) e 3 (3º grau)}
+      fim
+   ```
+3. Finalize o algoritmo atribuindo para cada campo o valor indicado no enunciado;
+
+   ```
+      início
+         NOME,                     {Variável para armazenar o nome do aluno}
+         SEXO,                     {Variável para armazenar o sexo do aluno}
+         ENDERECO,                 {Variável para armazenar o endereço do aluno}
+         CIDADE,                   {Variável para armazenar o nome da cidade onde o aluno reside}
+         UF,                       {Variável para armazenar a sigla do estado onde o aluno reside}
+         PAI,                      {Variável para armazenar o nome do pai do aluno}
+         MAE: literal              {Variável para armazenar o nome da mãe do aluno}
+         FONE,                     {Variável para armazenar o telefone do aluno, considerando apenas os números}
+         CEP,                      {Variável para armazenar o CEP da residência do aluno, considerando apenas os números}
+         RG,                       {Variável para armazenar o Registro Geral do aluno, considerando apenas os números}
+         DATANASC,                 {Variável para armazenar a data de nascimento do aluno, considerando apenas os números}
+         GRAUESC: numérico         {Variável para armazenar o grau de escolaridade do aluno. Serão aceitos somente 0 (analfabeto, 1 (1º grau), 2 (2º grau) e 3 (3º grau)}
+         NOME <- "André Martins"
+         SEXO <- "Masculino"
+         ENDERECO <- "Rua Santo Antônio, 29 - Centro"
+         CIDADE <- "São Paulo"
+         UF <- "SP"
+         PAI <- "João Martins"
+         MAE <- "Maria Martins"
+         FONE <- 2344565
+         CEP <- 102456827
+         RG <- 345344334
+         DATANASC <- 071281
+         GRAUESC <- 2         
+      fim
+   ```
    

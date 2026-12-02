@@ -99,9 +99,11 @@ de um aluno nas variáveis já declaradas. Os valores a serem atribuídos são:
    André Martins, masculino, Rua Santo Antônio, 29 - Centro, São Paulo, SP, 102456827, 234-4565, 07/12/81, 345443-34,
    João Martins, Maria Martins, 2º Grau.
 
-Represente as declarações em pseudocódigo.
+Represente as declarações em pseudocódigo e fluxograma.
 
 ### Solução
+
+#### Pseudocódigo
 
 1. Aproveite as variáveis declaradas na atividade 2;
 
@@ -160,4 +162,10 @@ Represente as declarações em pseudocódigo.
          GRAUESC <- 2         
       fim
    ```
+#### Fluxograma
+O fluxograma não permite declaração de variáveis, portanto, bata atribuir os valores do enunciado às variáveis.
+
+<img width="437" height="786" alt="Captura de tela de 2026-12-02 09-39-22" src="https://github.com/user-attachments/assets/80ac9de1-d367-4d96-a83b-2aa2f1a3ccc9" />
+
+
    

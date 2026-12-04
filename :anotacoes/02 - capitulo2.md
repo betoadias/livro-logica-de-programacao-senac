@@ -175,7 +175,75 @@ no algoritmo, Maria está entre aspas por se tratar de uma constante literal.
 
 A variável e o seu respectivo valor devem ser sempre do mesmo tipo, portanto, nunca utilize o comando atribuição 
 para colocar um valor em uma variável que não seja compatível com o tipo da variável. Por exemplo, NOME <- 26.
-   
+
+### Expressões
+Suponha que durante a construção de um algoritmo fosse necessário somar dois números. Para isso, existem as expressões, 
+utilizadas para obter ou modificar os valores de algumas variáveis. A seguir, você vai conhecer os tipos de expressões, 
+seus operadores e suas descrições.
+
+   - **Expressões aritméticas**: São expressões que utilizam operadores aritméticos e funções aritméticas envolvendo
+     constantes e variáveis numéricas:
+
+      #### Operadores aritméticos
+        
+      | Operador | Operação | Descrição |
+      | --- | --- | --- |
+      | + | Adição | Faz a soma de dois números
+      | - | Subtração | Faz a subtração de um número de outro
+      | * | Multiplicação | Faz a multiplicação de um número por outro
+      | / | Divisão | Faz a divisão de um número por outro
+      | ^ | Potenciação | Faz a elevação de um número a uma potência
+
+      Exemplos de expressões aritméticas com as variáveis numéricas A, B e C.
+
+      <img width="847" height="309" alt="Captura de tela de 2026-12-03 20-47-49" src="https://github.com/user-attachments/assets/2c5f7eac-f809-46c6-9f27-5fe7b31fa5f2" />
+
+      #### Funções aritméticas
+        
+      | Função | Sintaxe | Descrição |
+      | --- | --- | --- |
+      | Divisão inteira | x \ y | Faz a divisão inteira do número x pelo número y, ou seja, retorna somente a parte inteira da divisão.
+      | Resto da divisão inteira | x % y | Retorna o resto da divisão inteira do número x pelo número y.
+      | Raiz quadrada | x ^ 0,5 ou x ^ (1/2) | Retorna o valor da raiz quadrada do número x.
+     
+     Exemplos de funções aritméticas com as variáveis numéricas A, B e C.
+
+     <img width="849" height="175" alt="Captura de tela de 2026-12-03 20-59-44" src="https://github.com/user-attachments/assets/c42e06e8-b2c6-45dd-9c9f-bc78d97f5a03" />
+
+      Primeiramente, você deve inserir valores nas variáveis que serão utilizadas nas expressões. Isso é necessário para evitar erro,
+      pois, caso a variável utilizada na expressão não tenha valor, o computador não saberá qual valor deverá ser levado em conta no cálculo.
+
+      Assim como na matemática, existem regras de prioridade nas expressões aritméticas empregadas nos algoritmos.
+
+      #### Prioridades entre operações aritméticas
+
+     | Prioridade | Operações |
+     | --- | --- |
+     | 1 | Potenciação, radiciação |
+     | 2 | Multiplicação, divisão |
+     | 3 | Adição, subtração |
+
+     #### Uso de parênteses
+     São utilizados para estabelecer uma sequência de cálculo diferente das prioridades.
+     Por exemplo, na operação 2 + 10 / 2 = 7, empregou-se a prioridade,
+     mas na operação (2 + 10) / 2 = 6, os parênteses alteraram a prioridade.
+
+     Em algoritmos, os colchetes e chaves não são empregados no lugar de parênteses, pois têm outras funções.
+
+     As operações aritméticas só podem ser aplicadas em constantes e variáveis numéricas e o valor retornado
+     será sempre numérico.
+     
+
+
+     
+
+     
+
+      
+ 
+     
+      
+      
       
 
 
